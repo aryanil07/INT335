@@ -1,6 +1,6 @@
 # LPU First 15 --- Freshers' Onboarding & Campus Navigation Guide
 
-**Live website:** <https://lpufirst15.vercel.app/>
+**Live website:** <https://int335first15.vercel.app/>
 
 LPU First 15 is a responsive, six-page website designed to help Lovely
 Professional University (LPU) freshers navigate their first days on
@@ -16,7 +16,7 @@ backend or build step.
 
 Open the live deployment here:
 
-**<https://lpufirst15.vercel.app/>**
+**<https://int335first15.vercel.app/>**
 
 The site is deployed on Vercel. The source can be run locally or
 deployed again from a Git repository.
@@ -164,7 +164,7 @@ To deploy your own copy:
     project root (`.`), if Vercel asks for it.
 5.  Deploy the project and open the generated URL.
 
-The current live deployment is **<https://lpufirst15.vercel.app/>**.
+The current live deployment is **<https://int335first15.vercel.app/>**.
 
 ## Customisation
 
